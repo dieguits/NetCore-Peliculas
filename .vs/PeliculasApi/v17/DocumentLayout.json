@@ -1,0 +1,105 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "Z:\\PeliculasApi\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{DDE23D71-E9B8-4560-81BB-462778B741CE}|PeliculasApi\\PeliculasApi.csproj|z:\\peliculasapi\\peliculasapi\\controllers\\genderscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{DDE23D71-E9B8-4560-81BB-462778B741CE}|PeliculasApi\\PeliculasApi.csproj|solutionrelative:peliculasapi\\controllers\\genderscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DDE23D71-E9B8-4560-81BB-462778B741CE}|PeliculasApi\\PeliculasApi.csproj|z:\\peliculasapi\\peliculasapi\\utilities\\automapperprofiles.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{DDE23D71-E9B8-4560-81BB-462778B741CE}|PeliculasApi\\PeliculasApi.csproj|solutionrelative:peliculasapi\\utilities\\automapperprofiles.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DDE23D71-E9B8-4560-81BB-462778B741CE}|PeliculasApi\\PeliculasApi.csproj|z:\\peliculasapi\\peliculasapi\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{DDE23D71-E9B8-4560-81BB-462778B741CE}|PeliculasApi\\PeliculasApi.csproj|solutionrelative:peliculasapi\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DDE23D71-E9B8-4560-81BB-462778B741CE}|PeliculasApi\\PeliculasApi.csproj|z:\\peliculasapi\\peliculasapi\\dtos\\genderdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{DDE23D71-E9B8-4560-81BB-462778B741CE}|PeliculasApi\\PeliculasApi.csproj|solutionrelative:peliculasapi\\dtos\\genderdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DDE23D71-E9B8-4560-81BB-462778B741CE}|PeliculasApi\\PeliculasApi.csproj|z:\\peliculasapi\\peliculasapi\\dtos\\gendercreationdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{DDE23D71-E9B8-4560-81BB-462778B741CE}|PeliculasApi\\PeliculasApi.csproj|solutionrelative:peliculasapi\\dtos\\gendercreationdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 4,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "AutoMapperProfiles.cs",
+              "DocumentMoniker": "Z:\\PeliculasApi\\PeliculasApi\\Utilities\\AutoMapperProfiles.cs",
+              "RelativeDocumentMoniker": "PeliculasApi\\Utilities\\AutoMapperProfiles.cs",
+              "ToolTip": "Z:\\PeliculasApi\\PeliculasApi\\Utilities\\AutoMapperProfiles.cs",
+              "RelativeToolTip": "PeliculasApi\\Utilities\\AutoMapperProfiles.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAArAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-18T23:40:05.882Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Program.cs",
+              "DocumentMoniker": "Z:\\PeliculasApi\\PeliculasApi\\Program.cs",
+              "RelativeDocumentMoniker": "PeliculasApi\\Program.cs",
+              "ToolTip": "Z:\\PeliculasApi\\PeliculasApi\\Program.cs",
+              "RelativeToolTip": "PeliculasApi\\Program.cs",
+              "ViewState": "AgIAAAMAAADgNDMzM/MmwBEAAAApAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-18T22:59:29.118Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "GenderDTO.cs",
+              "DocumentMoniker": "Z:\\PeliculasApi\\PeliculasApi\\DTOs\\GenderDTO.cs",
+              "RelativeDocumentMoniker": "PeliculasApi\\DTOs\\GenderDTO.cs",
+              "ToolTip": "Z:\\PeliculasApi\\PeliculasApi\\DTOs\\GenderDTO.cs",
+              "RelativeToolTip": "PeliculasApi\\DTOs\\GenderDTO.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAWAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-18T22:54:53.4Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "GenderCreationDTO.cs",
+              "DocumentMoniker": "Z:\\PeliculasApi\\PeliculasApi\\DTOs\\GenderCreationDTO.cs",
+              "RelativeDocumentMoniker": "PeliculasApi\\DTOs\\GenderCreationDTO.cs",
+              "ToolTip": "Z:\\PeliculasApi\\PeliculasApi\\DTOs\\GenderCreationDTO.cs",
+              "RelativeToolTip": "PeliculasApi\\DTOs\\GenderCreationDTO.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAUAAAAiAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-18T22:49:29.55Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "GendersController.cs",
+              "DocumentMoniker": "Z:\\PeliculasApi\\PeliculasApi\\Controllers\\GendersController.cs",
+              "RelativeDocumentMoniker": "PeliculasApi\\Controllers\\GendersController.cs",
+              "ToolTip": "Z:\\PeliculasApi\\PeliculasApi\\Controllers\\GendersController.cs",
+              "RelativeToolTip": "PeliculasApi\\Controllers\\GendersController.cs",
+              "ViewState": "AgIAACIAAAAAAAAAAAAqwC4AAABrAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-18T20:57:18.619Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
