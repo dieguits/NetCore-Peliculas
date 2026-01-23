@@ -1,6 +1,18 @@
-﻿namespace PeliculasApi.Utilities
+﻿using Microsoft.EntityFrameworkCore;
+
+namespace PeliculasApi.Utilities
 {
-    public class HttpContextExtensions
+    public static class HttpContextExtensions
     {
+        public async static Task InsertParametersPaginationHeader<T>(this HttpContext httpContext, IQueryable<T> queryable)
+        {
+            if(httpContext is null)
+            {
+                throw new ArgumentNullException(nameof(httpContext));
+            }
+
+            double quantity = await queryable.CountAsync();
+            httpContext.Response.Headers.Append("register-quantity-total", quantity.ToString());
+        }
     }
 }

@@ -1,12 +1,76 @@
 [
   {
+    "ContainingType": "PeliculasApi.Controllers.ActorController",
+    "Method": "Post",
+    "RelativePath": "api/actors",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "Name",
+        "Type": "System.String",
+        "IsRequired": false
+      },
+      {
+        "Name": "DateOfBirth",
+        "Type": "System.DateTime",
+        "IsRequired": false
+      },
+      {
+        "Name": "Picture",
+        "Type": "Microsoft.AspNetCore.Http.IFormFile",
+        "IsRequired": false
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "PeliculasApi.Controllers.ActorController",
+    "Method": "Get",
+    "RelativePath": "api/actors/{id}",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "id",
+        "Type": "System.Int32",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": [
+      {
+        "Type": "PeliculasApi.DTOs.ActorDTO",
+        "MediaTypes": [
+          "text/plain",
+          "application/json",
+          "text/json"
+        ],
+        "StatusCode": 200
+      }
+    ],
+    "EndpointName": "GetActorById"
+  },
+  {
     "ContainingType": "PeliculasApi.Controllers.GendersController",
     "Method": "Get",
     "RelativePath": "api/genders",
     "HttpMethod": "GET",
     "IsController": true,
     "Order": 0,
-    "Parameters": [],
+    "Parameters": [
+      {
+        "Name": "Page",
+        "Type": "System.Int32",
+        "IsRequired": false
+      },
+      {
+        "Name": "RecordsPerPage",
+        "Type": "System.Int32",
+        "IsRequired": false
+      }
+    ],
     "ReturnTypes": [
       {
         "Type": "System.Collections.Generic.List\u00601[[PeliculasApi.DTOs.GenderDTO, PeliculasApi, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]",
@@ -37,38 +101,6 @@
   },
   {
     "ContainingType": "PeliculasApi.Controllers.GendersController",
-    "Method": "Put",
-    "RelativePath": "api/genders",
-    "HttpMethod": "PUT",
-    "IsController": true,
-    "Order": 0,
-    "Parameters": [],
-    "ReturnTypes": [
-      {
-        "Type": "System.Void",
-        "MediaTypes": [],
-        "StatusCode": 200
-      }
-    ]
-  },
-  {
-    "ContainingType": "PeliculasApi.Controllers.GendersController",
-    "Method": "Delete",
-    "RelativePath": "api/genders",
-    "HttpMethod": "DELETE",
-    "IsController": true,
-    "Order": 0,
-    "Parameters": [],
-    "ReturnTypes": [
-      {
-        "Type": "System.Void",
-        "MediaTypes": [],
-        "StatusCode": 200
-      }
-    ]
-  },
-  {
-    "ContainingType": "PeliculasApi.Controllers.GendersController",
     "Method": "Get",
     "RelativePath": "api/genders/{id}",
     "HttpMethod": "GET",
@@ -93,5 +125,42 @@
       }
     ],
     "EndpointName": "GetGenderById"
+  },
+  {
+    "ContainingType": "PeliculasApi.Controllers.GendersController",
+    "Method": "Put",
+    "RelativePath": "api/genders/{id}",
+    "HttpMethod": "PUT",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "id",
+        "Type": "System.Int32",
+        "IsRequired": true
+      },
+      {
+        "Name": "genderCreationDTO",
+        "Type": "PeliculasApi.DTOs.GenderCreationDTO",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "PeliculasApi.Controllers.GendersController",
+    "Method": "Delete",
+    "RelativePath": "api/genders/{id}",
+    "HttpMethod": "DELETE",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "id",
+        "Type": "System.Int32",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
   }
 ]

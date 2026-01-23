@@ -1,7 +1,8 @@
 using Microsoft.EntityFrameworkCore;
 using PeliculasApi;
 using PeliculasApi.Utilities;
-using AutoMapper; // Ensure AutoMapper namespace is included  
+using AutoMapper;
+using PeliculasApi.Services; // Ensure AutoMapper namespace is included  
 
 var builder = WebApplication.CreateBuilder(args);
 
@@ -30,15 +31,19 @@ builder.Services.AddOutputCache(options =>
 //Injection dependency
 
 //Origins
-var allowOrigins = builder.Configuration.GetValue<string>("AllowedOrigins")!.Split(",");
+var allowedOrigins = builder.Configuration.GetValue<string>("AllowedOrigins")!.Split(",");
 
 builder.Services.AddCors(options =>
 {
     options.AddDefaultPolicy(optionsCors =>
     {
-        optionsCors.WithOrigins(allowOrigins).AllowAnyMethod().AllowAnyHeader();
+        optionsCors.WithOrigins(allowedOrigins).AllowAnyMethod().AllowAnyHeader()
+        .WithExposedHeaders("register-quantity-total");
     });
 });
+
+builder.Services.AddTransient<ISaveFiles, SaveFilesLocally>();
+builder.Services.AddHttpContextAccessor();
 
 var app = builder.Build();
 
@@ -51,6 +56,8 @@ if (app.Environment.IsDevelopment())
 
 
 app.UseHttpsRedirection();
+
+app.UseStaticFiles();
 
 app.UseCors();
 

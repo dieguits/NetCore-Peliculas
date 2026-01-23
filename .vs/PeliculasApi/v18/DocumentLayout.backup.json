@@ -1,0 +1,196 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\diego.perez\\projects\\Udemy Courses Study\\NetCore-Peliculas\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{DDE23D71-E9B8-4560-81BB-462778B741CE}|PeliculasApi\\PeliculasApi.csproj|c:\\users\\diego.perez\\projects\\udemy courses study\\netcore-peliculas\\peliculasapi\\controllers\\actorcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{DDE23D71-E9B8-4560-81BB-462778B741CE}|PeliculasApi\\PeliculasApi.csproj|solutionrelative:peliculasapi\\controllers\\actorcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DDE23D71-E9B8-4560-81BB-462778B741CE}|PeliculasApi\\PeliculasApi.csproj|c:\\users\\diego.perez\\projects\\udemy courses study\\netcore-peliculas\\peliculasapi\\controllers\\genderscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{DDE23D71-E9B8-4560-81BB-462778B741CE}|PeliculasApi\\PeliculasApi.csproj|solutionrelative:peliculasapi\\controllers\\genderscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DDE23D71-E9B8-4560-81BB-462778B741CE}|PeliculasApi\\PeliculasApi.csproj|c:\\users\\diego.perez\\projects\\udemy courses study\\netcore-peliculas\\peliculasapi\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{DDE23D71-E9B8-4560-81BB-462778B741CE}|PeliculasApi\\PeliculasApi.csproj|solutionrelative:peliculasapi\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DDE23D71-E9B8-4560-81BB-462778B741CE}|PeliculasApi\\PeliculasApi.csproj|c:\\users\\diego.perez\\projects\\udemy courses study\\netcore-peliculas\\peliculasapi\\applicationdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{DDE23D71-E9B8-4560-81BB-462778B741CE}|PeliculasApi\\PeliculasApi.csproj|solutionrelative:peliculasapi\\applicationdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DDE23D71-E9B8-4560-81BB-462778B741CE}|PeliculasApi\\PeliculasApi.csproj|c:\\users\\diego.perez\\projects\\udemy courses study\\netcore-peliculas\\peliculasapi\\dtos\\genderdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{DDE23D71-E9B8-4560-81BB-462778B741CE}|PeliculasApi\\PeliculasApi.csproj|solutionrelative:peliculasapi\\dtos\\genderdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DDE23D71-E9B8-4560-81BB-462778B741CE}|PeliculasApi\\PeliculasApi.csproj|c:\\users\\diego.perez\\projects\\udemy courses study\\netcore-peliculas\\peliculasapi\\entidades\\actor.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{DDE23D71-E9B8-4560-81BB-462778B741CE}|PeliculasApi\\PeliculasApi.csproj|solutionrelative:peliculasapi\\entidades\\actor.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DDE23D71-E9B8-4560-81BB-462778B741CE}|PeliculasApi\\PeliculasApi.csproj|c:\\users\\diego.perez\\projects\\udemy courses study\\netcore-peliculas\\peliculasapi\\migrations\\applicationdbcontextmodelsnapshot.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{DDE23D71-E9B8-4560-81BB-462778B741CE}|PeliculasApi\\PeliculasApi.csproj|solutionrelative:peliculasapi\\migrations\\applicationdbcontextmodelsnapshot.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DDE23D71-E9B8-4560-81BB-462778B741CE}|PeliculasApi\\PeliculasApi.csproj|c:\\users\\diego.perez\\projects\\udemy courses study\\netcore-peliculas\\peliculasapi\\utilities\\iqueryableextensions.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{DDE23D71-E9B8-4560-81BB-462778B741CE}|PeliculasApi\\PeliculasApi.csproj|solutionrelative:peliculasapi\\utilities\\iqueryableextensions.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DDE23D71-E9B8-4560-81BB-462778B741CE}|PeliculasApi\\PeliculasApi.csproj|c:\\users\\diego.perez\\projects\\udemy courses study\\netcore-peliculas\\peliculasapi\\dtos\\paginationdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{DDE23D71-E9B8-4560-81BB-462778B741CE}|PeliculasApi\\PeliculasApi.csproj|solutionrelative:peliculasapi\\dtos\\paginationdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DDE23D71-E9B8-4560-81BB-462778B741CE}|PeliculasApi\\PeliculasApi.csproj|c:\\users\\diego.perez\\projects\\udemy courses study\\netcore-peliculas\\peliculasapi\\utilities\\httpcontextextensions.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{DDE23D71-E9B8-4560-81BB-462778B741CE}|PeliculasApi\\PeliculasApi.csproj|solutionrelative:peliculasapi\\utilities\\httpcontextextensions.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "ActorController.cs",
+              "DocumentMoniker": "C:\\Users\\diego.perez\\projects\\Udemy Courses Study\\NetCore-Peliculas\\PeliculasApi\\Controllers\\ActorController.cs",
+              "RelativeDocumentMoniker": "PeliculasApi\\Controllers\\ActorController.cs",
+              "ToolTip": "C:\\Users\\diego.perez\\projects\\Udemy Courses Study\\NetCore-Peliculas\\PeliculasApi\\Controllers\\ActorController.cs",
+              "RelativeToolTip": "PeliculasApi\\Controllers\\ActorController.cs",
+              "ViewState": "AgIAACMAAAAAAAAAAAAowDYAAAAMAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-06T17:27:38.224Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "ApplicationDBContext.cs",
+              "DocumentMoniker": "C:\\Users\\diego.perez\\projects\\Udemy Courses Study\\NetCore-Peliculas\\PeliculasApi\\ApplicationDBContext.cs",
+              "RelativeDocumentMoniker": "PeliculasApi\\ApplicationDBContext.cs",
+              "ToolTip": "C:\\Users\\diego.perez\\projects\\Udemy Courses Study\\NetCore-Peliculas\\PeliculasApi\\ApplicationDBContext.cs",
+              "RelativeToolTip": "PeliculasApi\\ApplicationDBContext.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAAwAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-06T17:19:46.916Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\diego.perez\\projects\\Udemy Courses Study\\NetCore-Peliculas\\PeliculasApi\\Program.cs",
+              "RelativeDocumentMoniker": "PeliculasApi\\Program.cs",
+              "ToolTip": "C:\\Users\\diego.perez\\projects\\Udemy Courses Study\\NetCore-Peliculas\\PeliculasApi\\Program.cs",
+              "RelativeToolTip": "PeliculasApi\\Program.cs",
+              "ViewState": "AgIAABcAAAAAAAAAAAAAACwAAAAoAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-05T21:32:47.479Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "ApplicationDBContextModelSnapshot.cs",
+              "DocumentMoniker": "C:\\Users\\diego.perez\\projects\\Udemy Courses Study\\NetCore-Peliculas\\PeliculasApi\\Migrations\\ApplicationDBContextModelSnapshot.cs",
+              "RelativeDocumentMoniker": "PeliculasApi\\Migrations\\ApplicationDBContextModelSnapshot.cs",
+              "ToolTip": "C:\\Users\\diego.perez\\projects\\Udemy Courses Study\\NetCore-Peliculas\\PeliculasApi\\Migrations\\ApplicationDBContextModelSnapshot.cs",
+              "RelativeToolTip": "PeliculasApi\\Migrations\\ApplicationDBContextModelSnapshot.cs",
+              "ViewState": "AgIAABIAAAAAAAAAAAAIwEYAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-06T17:23:26.447Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "Actor.cs",
+              "DocumentMoniker": "C:\\Users\\diego.perez\\projects\\Udemy Courses Study\\NetCore-Peliculas\\PeliculasApi\\Entidades\\Actor.cs",
+              "RelativeDocumentMoniker": "PeliculasApi\\Entidades\\Actor.cs",
+              "ToolTip": "C:\\Users\\diego.perez\\projects\\Udemy Courses Study\\NetCore-Peliculas\\PeliculasApi\\Entidades\\Actor.cs",
+              "RelativeToolTip": "PeliculasApi\\Entidades\\Actor.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAAIAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-06T17:17:11.044Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "IQueryableExtensions.cs",
+              "DocumentMoniker": "C:\\Users\\diego.perez\\projects\\Udemy Courses Study\\NetCore-Peliculas\\PeliculasApi\\Utilities\\IQueryableExtensions.cs",
+              "RelativeDocumentMoniker": "PeliculasApi\\Utilities\\IQueryableExtensions.cs",
+              "ToolTip": "C:\\Users\\diego.perez\\projects\\Udemy Courses Study\\NetCore-Peliculas\\PeliculasApi\\Utilities\\IQueryableExtensions.cs",
+              "RelativeToolTip": "PeliculasApi\\Utilities\\IQueryableExtensions.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAAhAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-05T21:35:24.369Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "PaginationDTO.cs",
+              "DocumentMoniker": "C:\\Users\\diego.perez\\projects\\Udemy Courses Study\\NetCore-Peliculas\\PeliculasApi\\DTOs\\PaginationDTO.cs",
+              "RelativeDocumentMoniker": "PeliculasApi\\DTOs\\PaginationDTO.cs",
+              "ToolTip": "C:\\Users\\diego.perez\\projects\\Udemy Courses Study\\NetCore-Peliculas\\PeliculasApi\\DTOs\\PaginationDTO.cs",
+              "RelativeToolTip": "PeliculasApi\\DTOs\\PaginationDTO.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAAoAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-06T13:45:04.798Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "HttpContextExtensions.cs",
+              "DocumentMoniker": "C:\\Users\\diego.perez\\projects\\Udemy Courses Study\\NetCore-Peliculas\\PeliculasApi\\Utilities\\HttpContextExtensions.cs",
+              "RelativeDocumentMoniker": "PeliculasApi\\Utilities\\HttpContextExtensions.cs",
+              "ToolTip": "C:\\Users\\diego.perez\\projects\\Udemy Courses Study\\NetCore-Peliculas\\PeliculasApi\\Utilities\\HttpContextExtensions.cs",
+              "RelativeToolTip": "PeliculasApi\\Utilities\\HttpContextExtensions.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAqwA4AAABIAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-05T21:25:30.364Z",
+              "EditorCaption": ""
+            }
+          ]
+        },
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "GendersController.cs",
+              "DocumentMoniker": "C:\\Users\\diego.perez\\projects\\Udemy Courses Study\\NetCore-Peliculas\\PeliculasApi\\Controllers\\GendersController.cs",
+              "RelativeDocumentMoniker": "PeliculasApi\\Controllers\\GendersController.cs",
+              "ToolTip": "C:\\Users\\diego.perez\\projects\\Udemy Courses Study\\NetCore-Peliculas\\PeliculasApi\\Controllers\\GendersController.cs",
+              "RelativeToolTip": "PeliculasApi\\Controllers\\GendersController.cs",
+              "ViewState": "AgIAACwAAAAAAAAAAAAmwD4AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-05T20:23:17.975Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "GenderDTO.cs",
+              "DocumentMoniker": "C:\\Users\\diego.perez\\projects\\Udemy Courses Study\\NetCore-Peliculas\\PeliculasApi\\DTOs\\GenderDTO.cs",
+              "RelativeDocumentMoniker": "PeliculasApi\\DTOs\\GenderDTO.cs",
+              "ToolTip": "C:\\Users\\diego.perez\\projects\\Udemy Courses Study\\NetCore-Peliculas\\PeliculasApi\\DTOs\\GenderDTO.cs",
+              "RelativeToolTip": "PeliculasApi\\DTOs\\GenderDTO.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-06T18:17:45.466Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

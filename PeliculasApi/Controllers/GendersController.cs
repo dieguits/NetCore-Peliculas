@@ -5,6 +5,8 @@ using Microsoft.AspNetCore.OutputCaching;
 using Microsoft.EntityFrameworkCore;
 using PeliculasApi.DTOs;
 using PeliculasApi.Entidades;
+using PeliculasApi.Utilities;
+using System.Threading.Tasks;
 
 namespace PeliculasApi.Controllers
 {
@@ -33,27 +35,33 @@ namespace PeliculasApi.Controllers
             this._mapper = mapper;
         }
 
-        //[HttpGet]
-        //[Route("/GetSome")]
-        //public string GetSomething()
-        //{
-        //    return "Its working fine";
-        //}
-
         [HttpGet]
         [OutputCache(Tags = [cacheTag])]
-        public async Task<List<GenderDTO>> Get()
+        public async Task<List<GenderDTO>> Get([FromQuery] PaginationDTO pagination)
         {
-            return await context.Genders.ProjectTo<GenderDTO>(_mapper.ConfigurationProvider).ToListAsync();
+            var queryable = context.Genders;
+            await HttpContext.InsertParametersPaginationHeader(queryable);
+
+            return await queryable
+                .OrderBy(g => g.Name)
+                .Paginate(pagination)
+                .ProjectTo<GenderDTO>(_mapper.ConfigurationProvider).ToListAsync();
         }
 
         [HttpGet("{id:int}", Name = "GetGenderById")]
         [OutputCache(Tags = [cacheTag])]
         public async Task<ActionResult<GenderDTO>> Get(int id)
         {
-            var gender = await context.Genders.SingleOrDefaultAsync(gen => gen.Id == id);
+            var gender = await context.Genders
+                .ProjectTo<GenderDTO>(_mapper.ConfigurationProvider)
+                .FirstOrDefaultAsync(gen => gen.Id == id);
 
-            return gender == null ? NotFound() : Ok(gender);
+            if(gender is null)
+            {
+                return NotFound();
+            }
+
+            return Ok(gender);
         }
 
         [HttpPost]
@@ -64,6 +72,7 @@ namespace PeliculasApi.Controllers
                 var gender = _mapper.Map<Gender>(genderCreation);
                 context.Add(gender);
                 await context.SaveChangesAsync();
+                await outputCacheStore.EvictByTagAsync(cacheTag, default);
                 return CreatedAtRoute("GetGenderById", new { id = gender.Id }, gender);
 
             }
@@ -73,16 +82,38 @@ namespace PeliculasApi.Controllers
             }
         }
 
-        [HttpPut]
-        public void Put()
+        [HttpPut("{id:int}")]
+        public async Task<IActionResult> Put(int id, [FromBody] GenderCreationDTO genderCreationDTO)
         {
-            throw new NotImplementedException();
+            var genderExist = await context.Genders.AnyAsync(g => g.Id == id);
+
+            if (!genderExist)
+            {
+                return NotFound();
+            }
+
+            var gender = _mapper.Map<Gender>(genderCreationDTO);
+            gender.Id = id;
+
+            context.Update(gender);
+            await context.SaveChangesAsync();
+            await outputCacheStore.EvictByTagAsync(cacheTag, default);
+
+            return NoContent();
         }
 
-        [HttpDelete]
-        public void Delete()
+        [HttpDelete("{id:int}")]
+        public async Task<IActionResult> Delete(int id)
         {
-            throw new NotImplementedException();
+            var deletedGenders = await context.Genders.Where(g => g.Id == id).ExecuteDeleteAsync();
+        
+            if(deletedGenders == 0)
+            {
+                return NotFound();
+            }
+
+            await outputCacheStore.EvictByTagAsync(cacheTag, default);
+            return NoContent();
         }
     }
 }

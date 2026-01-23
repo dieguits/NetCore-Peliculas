@@ -3,15 +3,16 @@
     public class PaginationDTO
     {
         public int Page { get; set; } = 1;
-        private int RecordsPerPage { get; set; } = 10;
+
+        private int recordsPerPage = 10;
         private readonly int maxRecordsPerPage = 50;
 
-        public int RecordsPerPageValue
+        public int RecordsPerPage
         {
-            get { return RecordsPerPage; }
+            get { return recordsPerPage; }
             set
             {
-                RecordsPerPage = (value > maxRecordsPerPage) ? maxRecordsPerPage : value;
+                recordsPerPage = (value > maxRecordsPerPage) ? maxRecordsPerPage : value;
             }
         }
     }
